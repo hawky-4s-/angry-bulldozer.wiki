@@ -1,4 +1,4 @@
-- actions described in files in repository
+- actions described in buildfiles in repository
   - build steps
   - tools
   - easy syntax
@@ -10,3 +10,21 @@
   - build using the build files
   - send notifications in case of errors
 
+- architecture
+  - golang based
+  - distributed system
+    - master/slave?
+    - all master?
+  - easily scalable
+    - spin up binary and tell it where to look for other nodes
+    - gossip / raft ?
+    - keep alive?
+    - consul for HA?
+  - secrets management
+    - ssh
+    - logins
+    - built in vault?
+  - binary is also able to work as cli tool to manage it
+    - adding secrets etc?
+  - web application for users
+    - overview of cluster etc.
