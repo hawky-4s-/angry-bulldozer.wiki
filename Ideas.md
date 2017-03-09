@@ -9,6 +9,7 @@
   - spin up required container
   - build using the build files
   - send notifications in case of errors
+  - pipelines?
 
 - architecture
   - golang based
